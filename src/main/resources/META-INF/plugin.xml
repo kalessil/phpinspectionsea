@@ -1,7 +1,7 @@
 <idea-plugin require-restart="true">
   <id>com.kalessil.phpStorm.phpInspectionsEA</id>
   <name>Php Inspections (EA Extended)</name>
-  <version>6.4.0</version>
+  <version>6.4.1</version>
   <vendor email="ea.inspections.team@gmail.com">EA Inspections Team</vendor>
 
   <depends>com.jetbrains.php</depends>
@@ -765,7 +765,7 @@
 
 
     <applicationService serviceImplementation="com.kalessil.phpStorm.phpInspectionsEA.EASettings"/>
-    <applicationConfigurable instance="com.kalessil.phpStorm.phpInspectionsEA.EAApplicationConfiguration"/>
+    <applicationConfigurable instance="com.kalessil.phpStorm.phpInspectionsEA.EAApplicationConfiguration" displayName="Php Inspections (EA Extended)" />
     <errorHandler implementation="com.kalessil.phpStorm.phpInspectionsEA.EAErrorReporter"/>
     <postStartupActivity implementation="com.kalessil.phpStorm.phpInspectionsEA.EAStartupActivity"/>
     <notificationGroup id="Php Inspections (EA Extended) Update Notification" displayType="STICKY_BALLOON"/>

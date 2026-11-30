@@ -20,7 +20,7 @@ RUN tar xvf PhpStorm-*.tar.gz
 RUN cd PhpStorm-*/plugins && ls | grep -Evi "^(css|php)?$" | xargs rm -rf
 RUN wget --quiet --no-verbose https://plugins.jetbrains.com/plugin/download?rel=true&updateId=53701
 RUN cd -
-RUN wget --quiet --no-verbose https://getcomposer.org/composer.phar && mv composer.phar /usr/local/bin/composer && chmod +x /usr/local/bin/composer
+RUN wget --compression=auto --quiet --no-verbose https://getcomposer.org/composer.phar && mv composer.phar /usr/local/bin/composer && chmod +x /usr/local/bin/composer
 RUN composer require --optimize-autoloader kalessil/phpstorm-inspect
 
 COPY phpstorm.key /root/.PhpStorm${PHPSTORMVERSION}/config
